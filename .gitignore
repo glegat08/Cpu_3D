@@ -1,0 +1,15 @@
+# Build
+build/
+out/
+/x64/
+/Win32/
+/obj/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+
+/Tests/RenderingTests.cpp
+/Tests/RenderingTests.vcxproj
