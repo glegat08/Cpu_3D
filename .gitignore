@@ -12,4 +12,4 @@ out/
 *.user
 
 /Tests/RenderingTests.cpp
-/Tests/RenderingTests.vcxproj
+/Tests/RenderingTests.vcxproj*.mp4
